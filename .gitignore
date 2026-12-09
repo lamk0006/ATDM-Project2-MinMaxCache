@@ -1,0 +1,23 @@
+# Local credentials, configurations, build outputs and unsanitized logs
+application.properties
+*.properties.local
+.env
+.env.*
+*.log
+*log.txt
+experiment_help.txt
+*.jar
+*.class
+target/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+# Raw data and local experiment output (recorded summary CSVs are allowed)
+datasets/
+data/**/*.csv
+data/**/*.zip
+results_local/
+# Local notes and OS files
+~$*
+.DS_Store
+Thumbs.db

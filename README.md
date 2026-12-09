@@ -123,7 +123,3 @@ The second script also writes a workload CSV into its output directory; the refe
 ## Reproduction challenges and scope
 
 The reproduction encountered missing PATH entries, an unavailable Maven Winget package, initial PostgreSQL authentication failure, packaging warnings, local database configuration changes, a wide-to-long dataset transformation, and a first-query NullPointerException caused by confusing measurement labels with zero-based indices. The latter was resolved by changing `-measures 2` to `-measures 0`. The README and executable CLI differ; the actual CLI uses `-p` and `-agg`. The adapted runner was required for M4, and RawCache and OM3 remain outside the reproduced scope.
-
-## LLM assistance
-
-ChatGPT was used to plan the reproduction, troubleshoot environment and runtime issues, suggest SQL/PowerShell commands and an adapted Java M4 runner, analyze the recorded CSVs, generate graphs, and organize the report/repository. The experiments were executed on the student's local machine. Review the final report for a detailed, accurate disclosure of the actual assistance and verification performed. No synthetic performance measurements are presented.
